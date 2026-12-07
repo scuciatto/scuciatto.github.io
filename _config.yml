@@ -9,6 +9,7 @@ description: >-
 url: "https://scuciatto.github.io"
 baseurl: ""
 lang: en
+timezone: America/Sao_Paulo   # post dates are midnight here, locally and on GitHub
 
 author:
   name: Felipe Scuciatto
@@ -31,6 +32,7 @@ navigation:
     url: /blog/
 
 # Build settings. Everything here is supported by GitHub Pages out of the box.
+theme: null   # otherwise GitHub Pages adds its default theme (Primer) and its stylesheet
 markdown: kramdown
 highlighter: rouge
 kramdown:
