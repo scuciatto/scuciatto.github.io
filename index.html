@@ -1,20 +1,14 @@
 ---
 layout: default
 ---
+<section class="intro">
+  <h1>I'm Felipe, a Senior Engineering Manager at <a href="{{ site.author.company_url }}">Rocket.Chat</a>.</h1>
+  <p class="lede">I lead more than 20 engineers across Rocket.Chat's core app, mobile, desktop, QA, and SRE. Rocket.Chat is an open-source collaboration platform for organizations that need to own their conversations. Outside work, I still write code, mostly native Mac apps in Swift.</p>
+  <p><a href="{{ '/about/' | relative_url }}">More about me</a></p>
+</section>
 
-<div class="home">
-
-  <h1>Postsss</h1>
-
-  <ul class="posts">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-      </li>
-    {% endfor %}
-  </ul>
-
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-
-</div>
+<section class="home-section" aria-labelledby="writing-heading">
+  <h2 class="section-label" id="writing-heading">Writing</h2>
+  {% include post-list.html limit=5 %}
+  <p class="more"><a href="{{ '/blog/' | relative_url }}">All posts</a> · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+</section>

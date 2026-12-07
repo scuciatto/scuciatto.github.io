@@ -1,27 +1,14 @@
-<!DOCTYPE html>
-<html>
-
-  {% include head.html %}
-
-    <body id="page-top" class="index">
-
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    {% include head.html %}
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     {% include header.html %}
-    {% include portfolio_grid.html %}
-    {% include about.html %}
-    {% include contact.html %}
-
-
-    <!--
-      <div class="page-content">
-        <div class="wrap">
-        {{ content }}
-        </div>
-      </div>
-    -->
-
+    <main id="content" class="container">
+      {{ content }}
+    </main>
     {% include footer.html %}
-    {% include modals.html %}
-    {% include js.html %}
-
-    </body>
+  </body>
 </html>

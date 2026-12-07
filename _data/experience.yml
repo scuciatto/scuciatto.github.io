@@ -1,0 +1,42 @@
+# Roles listed on the About page, newest first. Source: LinkedIn profile.
+# Fields: role, company, url (optional), period, summary (optional).
+
+- role: Senior Engineering Manager
+  company: Rocket.Chat
+  url: https://www.rocket.chat
+  period: 2023 to present
+
+- role: Engineering Manager
+  company: Vetor Editora
+  period: 2021 to 2023
+  summary: Led the four-engineer team building VOL, a Ruby on Rails platform for applying psychological assessments in Brazil.
+
+- role: Senior Software Engineer and Team Lead
+  company: BairesDev
+  period: 2021 to 2022
+  summary: Tech lead on Ruby on Rails projects for clients in security, finance, and risk management.
+
+- role: CTO and Founder
+  company: Bee Touch
+  period: 2012 to 2021
+  summary: Built health and wellness software, including population health risk management, psychosocial assessments under Brazil's labor regulations, and AVAXpsi, a SaaS for psychological assessments.
+
+- role: CEO and Founder
+  company: Mobilize Team
+  period: 2011 to 2012
+  summary: Ran a team building iOS and Android apps for clients.
+
+- role: Researcher and IT Consultant
+  company: Centro de Pesquisas em Álcool e Drogas (CPAD)
+  period: 2011 to 2012
+  summary: Built a research database on drug use, with search and analysis tools and bridges to legacy systems.
+
+- role: Researcher
+  company: Universidade Federal de Ciências da Saúde de Porto Alegre
+  period: "2011"
+  summary: Built a Bayesian network processing framework for the SimDeCS project.
+
+- role: IT Projects Manager
+  company: Rede Sinodal de Educação
+  period: 2001 to 2010
+  summary: Coordinated IT projects.

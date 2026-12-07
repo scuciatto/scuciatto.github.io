@@ -1,0 +1,12 @@
+{%- comment -%}
+  An image with an optional caption. The image links to the full-size file,
+  so it can be zoomed on a phone. Parameters: src, alt, caption (optional),
+  width and height (optional, the size to show it at in CSS pixels; they also
+  stop the page from jumping while the image loads). See README.md.
+{%- endcomment -%}
+<figure>
+  <a href="{{ include.src | relative_url }}"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}"{% if include.width %} width="{{ include.width }}" height="{{ include.height }}"{% endif %} loading="lazy" decoding="async"></a>
+  {%- if include.caption %}
+  <figcaption>{{ include.caption }}</figcaption>
+  {%- endif %}
+</figure>

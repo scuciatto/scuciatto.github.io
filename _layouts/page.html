@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<article class="page">
+  <header class="page-header{% if page.avatar %} page-header--avatar{% endif %}">
+    {%- if page.avatar %}
+    <img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="{{ site.author.name }}" width="88" height="88">
+    {%- endif %}
+    <div>
+      <h1>{{ page.heading | default: page.title }}</h1>
+      {%- if page.lede %}
+      <p class="lede">{{ page.lede }}</p>
+      {%- endif %}
+    </div>
+  </header>
+  <div class="{% unless page.prose == false %}prose{% endunless %}">
+    {{ content }}
+  </div>
+</article>

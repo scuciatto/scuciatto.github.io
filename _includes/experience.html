@@ -1,0 +1,12 @@
+{%- comment -%} Roles from _data/experience.yml, newest first. {%- endcomment -%}
+<ul class="item-list experience-list">
+  {%- for job in site.data.experience %}
+  <li>
+    <p class="item-title">{{ job.role }}, {% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}</p>
+    <p class="meta">{{ job.period }}</p>
+    {%- if job.summary %}
+    <p class="item-summary">{{ job.summary }}</p>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>

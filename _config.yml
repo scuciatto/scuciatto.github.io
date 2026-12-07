@@ -1,10 +1,69 @@
-# Site settings
-title: Felipe Scuciatto
-email: scuciatto@gmail.com
-description: "Mobile Developer & Enterprenour"
-twitter_username: scuciatto
-github_username:  scuciatto
+# Site settings. Most personal details on the site come from this file.
+# Jekyll reads it once at startup, so restart `jekyll serve` after editing.
 
-# Build settings
+title: Felipe Scuciatto
+description: >-
+  I'm a Senior Engineering Manager at Rocket.Chat, with more than 20 years in
+  software. I write about managing engineering teams, and I build small,
+  private Mac apps on the side.
+url: "https://scuciatto.github.io"
+baseurl: ""
+lang: en
+
+author:
+  name: Felipe Scuciatto
+  role: Senior Engineering Manager
+  company: Rocket.Chat
+  company_url: https://www.rocket.chat
+  avatar: /assets/img/avatar.jpg
+  email: scuciatto@gmail.com   # Shown in the footer and on the About page. Delete to hide.
+
+social:
+  github: scuciatto
+  linkedin: scuciatto
+
+navigation:
+  - title: About
+    url: /about/
+  - title: Personal Projects
+    url: /projects/
+  - title: Blog
+    url: /blog/
+
+# Build settings. Everything here is supported by GitHub Pages out of the box.
 markdown: kramdown
-permalink: pretty
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  smart_quotes: apos,apos,quot,quot   # keep quotes and apostrophes straight
+
+permalink: /blog/:title/
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .jekyll-cache
+  - .sass-cache
+  - node_modules

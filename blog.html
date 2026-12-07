@@ -1,0 +1,18 @@
+---
+layout: page
+title: Blog
+permalink: /blog/
+prose: false
+lede: Notes on managing engineering teams and on the software I build outside work.
+---
+{%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{%- for year in years %}
+<section class="year" aria-labelledby="year-{{ year.name }}">
+  <h2 class="section-label" id="year-{{ year.name }}">{{ year.name }}</h2>
+  {% include post-list.html posts=year.items %}
+</section>
+{%- else %}
+<p>Nothing here yet.</p>
+{%- endfor %}
+
+<p class="more meta"><a href="{{ '/feed.xml' | relative_url }}">Subscribe by RSS</a></p>

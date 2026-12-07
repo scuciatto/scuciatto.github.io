@@ -1,0 +1,16 @@
+{%- comment -%}
+  Lists projects from _projects/, sorted by `order`.
+  Parameters: limit (default: all), heading (default: h3).
+{%- endcomment -%}
+{%- assign max = include.limit | default: 100 -%}
+{%- assign tag = include.heading | default: "h3" -%}
+{%- assign projects = site.projects | sort: "order", "last" -%}
+<ul class="item-list project-list">
+  {%- for project in projects limit: max %}
+  <li>
+    <{{ tag }} class="item-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></{{ tag }}>
+    <p class="item-summary">{{ project.summary }}</p>
+    <p class="meta">{{ project.year }}{% if project.stack %} · {{ project.stack | first }}{% endif %}{% if project.status %} · {{ project.status }}{% endif %}</p>
+  </li>
+  {%- endfor %}
+</ul>

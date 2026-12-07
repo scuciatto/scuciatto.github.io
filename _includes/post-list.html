@@ -1,0 +1,16 @@
+{%- comment -%}
+  Lists posts, newest first.
+  Parameters: posts (default: all posts), limit (default: all).
+{%- endcomment -%}
+{%- assign max = include.limit | default: 1000 -%}
+{%- assign posts = include.posts | default: site.posts -%}
+<ul class="item-list post-list">
+  {%- for post in posts limit: max %}
+  <li>
+    <time class="meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {%- else %}
+  <li class="empty">Nothing here yet.</li>
+  {%- endfor %}
+</ul>
